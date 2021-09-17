@@ -43,3 +43,49 @@ $builder
     ->addText('headline');
 ```
 The previous code will remove the `title` field and then add a new `headline` field.
+
+## Modifying nested fields
+Added in [1.12.0](https://github.com/StoutLogic/acf-builder/releases/tag/1.12.0) is the ability to modify and remove fields nested in Groups / Repeaters / Flexible Content fields
+
+Say you have repeater but you want to update the width of one of the fields within it. You can do it a couple of ways:
+
+```php
+$builder
+    ->getField('items')
+        ->modifyField('headline', [
+            'wrapper' => [
+                'width' => '50%'
+            ]
+        ]);
+]);
+```
+
+Alternatively you can use a shorthand method with the `->` delimiter to directly reach the field:
+```php
+$builder
+    ->modifyField('items->headline', [
+        'wrapper' => [
+            'width' => '50%'
+        ]
+    ]);
+```
+
+To remove a layout from a flexible content field you can:
+```php
+$builder->getField('sections')->removeLayout('hero');
+```
+or
+```php
+$builder->removeField('sections->hero');
+```
+
+You can also nest as deep as necessary. The following will add a sub title field after the title field in the hero layout of a sections flexible content field.
+```php
+$builder->modifyField('sections->hero->title', function(FieldsBuilder $fieldsBuilder) {
+    $fieldsBuilder->addText('sub_title');
+    return $fieldsBuilder;
+});
+```
+
+### Notes:
+You can't modify a Flexible Content field or a FieldsBuilder with a closure, only an array.
