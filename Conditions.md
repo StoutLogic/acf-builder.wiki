@@ -1,5 +1,5 @@
 # Conditions
-ACF allows fields to be visible or hidden based on the values of other fields, but only based on a field that has choices: checkbox, radio, select, true_false. These conditions work exactly like the [field group locations](location) work, being comprised by and / or logic, where `or` takes precedence to `and`.
+ACF allows fields to be visible or hidden based on the values of other fields. These conditions work exactly like the [field group locations](location) work, being comprised by and / or logic, where `or` takes precedence to `and`.
 ```php
 use StoutLogic\AcfBuilder\FieldsBuilder;
 
@@ -11,6 +11,19 @@ $colors
         ->conditional('color', '==', 'other');
 ```
 The above will show a text box if 'other' is selected from color, otherwise it will not be displayed in the admin.
+
+
+Text values can also be used to hide and show fields:
+```php
+use StoutLogic\AcfBuilder\FieldsBuilder;
+
+$address = new FieldsBuilder('address');
+$address
+    ->addText('line1')
+    ->addText('line2')
+        ->conditional('line1', '!=', '');
+```
+The above will only show the address line 2 field if line 1 is filled out.
 
 ## Complex Logic
 Fields can be made visible or hidden based on more complex logic. The same rules apply as for [field group locations](location#complex-logic)
