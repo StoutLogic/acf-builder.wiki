@@ -1,5 +1,7 @@
 # Field Types 
 
+Below are the different field types that exist along with their default attributes. Only include the attributes that you need to change from their default value.
+
 ## Basic 
 
 ### Text 
