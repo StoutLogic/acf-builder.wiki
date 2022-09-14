@@ -51,7 +51,6 @@ $fields
         'label' => 'Number Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -74,7 +73,6 @@ $fields
         'label' => 'Email Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -94,7 +92,6 @@ $fields
         'label' => 'URL Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -112,7 +109,6 @@ $fields
         'label' => 'Password Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -133,7 +129,6 @@ $fields
         'label' => 'WYSIWYG Field'
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -155,7 +150,6 @@ $fields
         'label' => 'Oembed Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -174,7 +168,6 @@ $fields
         'label' => 'Image FIeld',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -201,7 +194,6 @@ $fields
         'label' => 'File Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -223,7 +215,6 @@ $fields
         'label' => 'Gallery Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -253,7 +244,6 @@ $fields
         'label' => 'Select Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -278,7 +268,6 @@ $fields
         'label' => 'Checkbox Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -302,7 +291,6 @@ $fields
         'label' => 'Radio Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -326,7 +314,6 @@ $fields
         'label' => 'True / False Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -350,7 +337,6 @@ $fields
         'label' => 'Link Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -368,7 +354,6 @@ $fields
         'label' => 'Post Object Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -392,7 +377,6 @@ $fields
         'type' => 'page_link',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -414,7 +398,6 @@ $fields
         'label' => 'Relationship Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -442,7 +425,6 @@ $fields
         'label' => 'Taxonomy Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -467,7 +449,6 @@ $fields
         'label' => 'User Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -489,7 +470,6 @@ $fields
         'label' => 'Google Map Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -510,7 +490,6 @@ $fields
         'label' => 'Date Picker Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -530,7 +509,6 @@ $fields
         'label' => 'Date Time Picker Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -547,7 +525,6 @@ $fields
         'label' => 'Time Picker Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -566,7 +543,6 @@ $fields
         'label' => 'Color Picker Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
@@ -584,7 +560,6 @@ $fields
         'label' => 'Message Field',
         'instructions' => '',
         'required' => 0,
-        'conditional_logic' => 0,
         'wrapper' => [
             'width' => '',
             'class' => '',
