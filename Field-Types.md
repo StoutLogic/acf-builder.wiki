@@ -128,7 +128,7 @@ $fields
 ```php
 $fields 
     ->addWysiwyg('wysiwyg_field', [
-        'label' => 'WYSIWYG Field'
+        'label' => 'WYSIWYG Field',
         'instructions' => '',
         'required' => 0,
         'wrapper' => [
